@@ -94,3 +94,9 @@ I'm inclined to see if there's a way to leave the current lyo.client Java client
 
 Any wink/jersey based client can work with any wink/jersey based server.
 No client or server would need to support both wink and jersey
+
+## New OSLC Client Design
+
+Create two new maven projects, java-client and java-client-samples, based on the existing oslc-java-client and oslc-java-samples projects, but implemented using JAX-RS 2.0 and not using Wink.
+
+Revert the existing oslc-java-client and oslc-java-samples changes back to their 2.4.0 master, and leave these implemented on oslc4j-wink.
